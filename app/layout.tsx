@@ -38,12 +38,21 @@ export const metadata: Metadata = {
     ],
 
     authors: [{ name: "Rahul Dolai" }],
-
     openGraph: {
         title: "Rahul Dolai - Full Stack Developer",
-        description: "Building modern web applications and business websites.",
-        url: "https://www.rahull.me/",
+        description:
+            "Portfolio of Rahul Dolai. React, Next.js, Node.js, MongoDB developer.",
+        url: "https://rahull.me",
         siteName: "Rahul Dolai Portfolio",
+        images: [
+            {
+                url: "/profile.png",
+                width: 1200,
+                height: 630,
+                alt: "Rahul Dolai Portfolio",
+            },
+        ],
+        locale: "en_US",
         type: "website",
     },
 };

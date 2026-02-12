@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root {
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -17,10 +17,59 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
-body {
+/* body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+} */
+/* ===== GRID BACKGROUND ===== */
+
+body {
+    background-color: #fcfeff;
+    font-family: Inter, sans-serif;
+    position: relative;
+}
+/* default website font */
+body {
+    font-family: var(--font-outfit);
+}
+
+/* code / terminal style text */
+.mono {
+    font-family: var(--font-mono);
+    letter-spacing: 0.08em;
+}
+/* ===== Developer monospace text (exact match) ===== */
+
+.dev-text {
+    font-family:
+        ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+        "Liberation Mono", "Courier New", monospace;
+
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* grid pattern */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    /* two gradients = vertical + horizontal lines */
+    background-image:
+        linear-gradient(#d6d9dd 1px, transparent 1px),
+        linear-gradient(90deg, #d6d9dd 1px, transparent 1px);
+
+    /* square size */
+    background-size: 42px 42px;
+
+    opacity: 0.7;
+    z-index: -1;
 }

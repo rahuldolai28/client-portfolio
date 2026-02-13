@@ -2,13 +2,25 @@ export const personSchema = {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Rahul Dolai",
+    alternateName: "Rahul Dolai Developer",
     url: "https://www.rahull.me/",
     image: "https://www.rahull.me/rahul.webp",
     jobTitle: "Full Stack Developer",
+
+    nationality: {
+        "@type": "Country",
+        name: "India",
+    },
+    address: {
+        "@type": "kolkata, saltlake, sector 4",
+        addressCountry: "India",
+    },
+    email: "mailto:rahuldolai004@gmail.com",
     worksFor: {
         "@type": "Organization",
         name: "Freelance",
     },
+
     sameAs: [
         "https://github.com/rahuldolai28",
         "https://x.com/rahuldolai004",

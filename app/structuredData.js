@@ -4,8 +4,16 @@ export const personSchema = {
     name: "Rahul Dolai",
     alternateName: "Rahul Dolai Developer",
     url: "https://www.rahull.me/",
-    image: "https://www.rahull.me/rahul.webp",
-    jobTitle: "Full Stack Developer",
+    image: "https://www.rahull.me/favicon.ico",
+    jobTitle: [
+        "Software Developer",
+        "Full Stack MERN Developer",
+        "React Developer",
+        "Node.js Developer",
+        "Frontend Developer",
+        "Backend Developer",
+        "Freelance Web Developer",
+    ],
 
     nationality: {
         "@type": "Country",
@@ -29,11 +37,14 @@ export const personSchema = {
         "https://www.facebook.com/rahuldolai3010",
     ],
     knowsAbout: [
-        "React",
+        "React.js",
         "Next.js",
         "Node.js",
+        "Express.js",
         "MongoDB",
-        "Web Development",
-        "MERN Stack",
+        "REST API",
+        "Authentication (JWT)",
+        "Website Deployment",
+        "Responsive Web Design",
     ],
 };

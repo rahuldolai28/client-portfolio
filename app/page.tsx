@@ -10,14 +10,14 @@ export default function Home() {
         <main className="p-4 md:pt-8 md:px-10">
             <div className="max-w-7xl mx-auto bg-white rounded-xl shadow-md overflow-hidden border border-gray-200 z-10">
                 {/* top dots */}
-                <div className="flex justify-between items-center p-6 md:pb-0  border-gray-100">
+                <div className="flex justify-between items-center px-6 pt-6   border-gray-100">
                     <div className="flex gap-2">
                         <div className="w-3 h-3 rounded-full bg-[#DA1120]"></div>
                         <div className="w-3 h-3 rounded-full bg-[#E4A300]"></div>
                         <div className="w-3 h-3 rounded-full bg-[#00A844]"></div>
                     </div>
 
-                    <div className="dev-text text-gray-950">
+                    <div className="dev-text text-[11px] md:text-[14px] text-gray-950">
                         WEB DEV • DEVOPS • CLOUD NATIVE
                     </div>
                 </div>

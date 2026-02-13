@@ -33,7 +33,7 @@ export default function ProjectsCard() {
       </p>
 
       {/* grid */}
-      <div className="grid grid-cols-2 gap-4">
+      <div className="grid md:grid-cols-2 gap-4">
 
         {projects.map((project, index) => (
           <a
@@ -59,8 +59,8 @@ export default function ProjectsCard() {
           >
 
             {/* top row */}
-            <div className="flex justify-between items-start mb-2">
-              <h4 className="font-semibold text-[15px] text-gray-800">
+            <div className="flex justify-between items-start mb-1 md:mb-2">
+              <h4 className="font-semibold text-[17px] md:text-[15px] text-gray-800">
                 {project.title}
               </h4>
 

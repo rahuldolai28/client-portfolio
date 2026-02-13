@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { FaLinkedinIn, FaGithub, FaYoutube, FaInstagram } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 
 export default function ProfileCard() {
     return (
@@ -17,27 +18,26 @@ export default function ProfileCard() {
                     </h1>
                     <div className="flex gap-3 mt-6">
                         <a
-                            href="#"
+                            href="https://www.linkedin.com/in/rahul-dolai-7105962b6/"
                             className="w-8 h-8 rounded-full bg-sky-500 flex items-center justify-center text-white">
                             <FaLinkedinIn />
                         </a>
 
                         <a
-                            href="#"
-                            className="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-white">
-                            <FaGithub />
+                            href="https://x.com/rahuldolai004"
+                            className="w-8 h-8 rounded-full bg-gray-950 flex items-center justify-center text-white">
+                            <FaXTwitter />
                         </a>
 
                         <a
-                            href="#"
-                            className="w-8 h-8 rounded-full bg-red-500 flex items-center justify-center text-white">
-                            <FaYoutube />
-                        </a>
-
-                        <a
-                            href="#"
+                            href="https://www.instagram.com/rahul_k_3010"
                             className="w-8 h-8 rounded-full bg-linear-to-tr from-yellow-400 to-pink-500 flex items-center justify-center text-white">
                             <FaInstagram />
+                        </a>
+                        <a
+                            href="https://github.com/rahuldolai28"
+                            className="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-white">
+                            <FaGithub />
                         </a>
                     </div>
                 </div>

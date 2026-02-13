@@ -9,7 +9,8 @@ export default function LearningCard() {
         p-8
         text-white
         flex flex-col
-        h-[500px]
+        h-[550px]
+        md:h-[500px]
         overflow-hidden
 
         bg-gradient-to-br
@@ -75,7 +76,7 @@ export default function LearningCard() {
 
 
       {/* large bottom text */}
-      <h3 className="relative text-2xl font-bold leading-tight mt-auto text-white/95">
+      <h3 className="relative text-2xl  font-bold leading-tight mt-auto text-white/95">
         Real-world development knowledge, project building, mistakes, fixes and strategies that
         actually make you a better developer.
       </h3>

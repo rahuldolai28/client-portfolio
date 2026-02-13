@@ -3,6 +3,7 @@ export const personSchema = {
   "@type": "Person",
   name: "Rahul Dolai",
   url: "https://www.rahull.me/",
+  image: "https://www.rahull.me/rahul.webp",
   jobTitle: "Full Stack Developer",
   worksFor: {
     "@type": "Organization",

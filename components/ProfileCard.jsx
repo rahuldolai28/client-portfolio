@@ -4,19 +4,19 @@ import { FaXTwitter } from "react-icons/fa6";
 
 export default function ProfileCard() {
     return (
-        <div className="rounded-xl bg-white border border-gray-200 p-6 shadow-sm">
+        <div className="rounded-xl bg-white border border-gray-200 pr-3 p-6 md:p-6 shadow-sm">
             <div className="flex justify-between items-start">
                 <div>
-                    <h2 className="text-[10px]  font-bold text-gray-400 uppercase leading-tight">
+                    <h2 className="text-[10px]  font-semibold text-gray-400 uppercase leading-tight">
                         Full Stack Developer
                         <br />
                         MERN & Freelance
                     </h2>
 
-                    <h1 className="text-2xl md:text-4xl font-black text-gray-950 mt-2">
+                    <h1 className=" text-3xl md:text-4xl font-black text-gray-950 mt-2">
                         Rahul Dolai
                     </h1>
-                    <div className="flex gap-3 mt-6">
+                    <div className="flex gap-3 mt-8">
                         <a
                             href="https://www.linkedin.com/in/rahul-dolai-7105962b6/"
                             className="w-8 h-8 rounded-full bg-sky-500 flex items-center justify-center text-white">
@@ -42,13 +42,15 @@ export default function ProfileCard() {
                     </div>
                 </div>
 
-                <Image
-                    src="/profile.png"
-                    width={90}
-                    height={110}
-                    alt="Rahul Dolai Full Stack Developer"
-                    className="rounded-xl object-cover"
-                />
+                <div className="relative w-26 h-36 md:w-32 md:h-36 rounded-2xl overflow-hidden shadow-lg">
+                    <Image
+                        src="/rahul1.webp"
+                        alt="Rahul Dolai - Software Developer"
+                        fill
+                        className="object-cover"
+                        priority
+                    />
+                </div>
             </div>
         </div>
     );

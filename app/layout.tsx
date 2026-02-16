@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     metadataBase: new URL("https://rahull.me"),
 
     title: {
-        default: "Rahul Dolai | Full Stack MERN Developer",
+        default: "Rahul Dolai | Web Developer",
         template: "%s | Rahul Dolai",
     },
 
@@ -62,7 +62,8 @@ export const metadata: Metadata = {
     },
 
     icons: {
-        icon: "/favicon.ico",
+        // icon: "/favicon.ico",
+        icon: "/favicon512.webp",
         shortcut: "/favicon-16x16.png",
         apple: "/apple-touch-icon.png",
     },

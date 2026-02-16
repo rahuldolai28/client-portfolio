@@ -4,7 +4,7 @@ export const personSchema = {
     name: "Rahul Dolai",
     alternateName: "Rahul Dolai Developer",
     url: "https://www.rahull.me/",
-    image: "https://www.rahull.me/favicon.ico",
+    image: "/favicon512.webp",
     jobTitle: [
         "Software Developer",
         "Full Stack MERN Developer",
